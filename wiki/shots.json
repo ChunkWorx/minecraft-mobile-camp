@@ -1,0 +1,9 @@
+{"shots": [
+  {"from": "run/booth/screenshots/06-camp-complete.png", "to": "img/camp.webp"},
+  {"from": "run/booth/screenshots/02-deck-unfolding.png", "to": "img/unfolding.webp"},
+  {"from": "run/booth/screenshots/04-walls-and-canopy.png", "to": "img/walls.webp"},
+  {"from": "run/booth/screenshots/07-workshop-front.png", "to": "img/workshop.webp"},
+  {"from": "run/booth/screenshots/08-bedroom-storage.png", "to": "img/bedroom.webp"},
+  {"from": "run/booth/screenshots/09-collapse-button.png", "to": "img/controls.webp"},
+  {"from": "run/booth/screenshots/12-module-bays.png", "to": "img/modules.webp", "crop": [460, 225, 820, 490], "screen": true}
+]}
