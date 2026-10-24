@@ -135,6 +135,6 @@ Add-ons may register ModuleItem instances in one of four bays with immutable,
 non-overlapping parts inside a 2×2×3 volume. Keep coordinates stable across updates:
 cargo is keyed by them. This Java extension point is not a datapack module loader.
 
-Copyright Rusty Shackleford and nfx. AGPL-3.0-or-later.
+Copyright Chunkworks. AGPL-3.0-or-later.
 
 Clean release results: [version 0.3.0](devtools/verification/release-0.3.0.md).
