@@ -1,6 +1,6 @@
 # C.A.M.P. engineering
 
-Read `/home/rusty/Code/minecraft mods/AGENTS.md` and its routed shared rules.
+Read `/home/rusty/Code/chunkworx/AGENTS.md` and its routed shared rules.
 Read `knowledge/PROJECT.md`, `knowledge/decisions/README.md` and relevant decisions
 before nontrivial work. Distinguish accepted design from proposals.
 
